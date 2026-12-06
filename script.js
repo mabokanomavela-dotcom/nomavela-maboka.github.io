@@ -19,7 +19,7 @@ const movies = [
         "year": 2023,
         "duration": "1h 38m",
         "description": "A lighthouse keeper and his granddaughter share one last summer.",
-        "poster": "images/poster-2.png",
+        "poster": "poster-2.png",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sintel (2010), Blender Foundation, CC BY 3.0"
     },
@@ -31,7 +31,7 @@ const movies = [
         "year": 2022,
         "duration": "12 episodes",
         "description": "Two arcade characters fix games after everyone goes home.",
-        "poster": "images/poster-3.png",
+        "poster": "poster-3.png",
         "trailer": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
         "credit": "Big Buck Bunny (2008), Blender Foundation, CC BY 3.0"
     },
@@ -43,7 +43,7 @@ const movies = [
         "year": 2024,
         "duration": "58m",
         "description": "A small research crew records the sounds of the ocean.",
-        "poster": "images/poster-4.png",
+        "poster": "poster-4.png",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sintel (2010), Blender Foundation, CC BY 3.0"
     },
@@ -55,7 +55,7 @@ const movies = [
         "year": 2021,
         "duration": "8 episodes",
         "description": "A diner night shift deals with strange customers and broken coffee machines.",
-        "poster": "images/poster-5.png",
+        "poster": "poster-5.png",
         "trailer": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
         "credit": "Big Buck Bunny (2008), Blender Foundation, CC BY 3.0"
     },
@@ -67,7 +67,7 @@ const movies = [
         "year": 2025,
         "duration": "2h 06m",
         "description": "Seven astronauts discover a planet missing from every map.",
-        "poster": "images/poster-6.png",
+        "poster": "poster-6.png",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sintel (2010), Blender Foundation, CC BY 3.0"
     },
@@ -79,7 +79,7 @@ const movies = [
         "year": 2023,
         "duration": "6 episodes",
         "description": "A camera crew follows animal migration paths on foot.",
-        "poster": "images/poster-7.png",
+        "poster": "poster-7.png",
         "trailer": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
         "credit": "Big Buck Bunny (2008), Blender Foundation, CC BY 3.0"
     },
@@ -91,7 +91,7 @@ const movies = [
         "year": 2022,
         "duration": "1h 47m",
         "description": "A shy boy makes a new friend through notes folded into paper planes.",
-        "poster": "images/poster-8.png",
+        "poster": "poster-8.png",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sintel (2010), Blender Foundation, CC BY 3.0"
     },
@@ -103,7 +103,7 @@ const movies = [
         "year": 2020,
         "duration": "1h 29m",
         "description": "A town tries to cope with a monster that only wakes up on Mondays.",
-        "poster": "images/poster-9.png",
+        "poster": "poster-9.png",
         "trailer": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
         "credit": "Big Buck Bunny (2008), Blender Foundation, CC BY 3.0"
     },
@@ -115,7 +115,7 @@ const movies = [
         "year": 2024,
         "duration": "1h 56m",
         "description": "An apprentice finds a hidden clock counting down to a secret.",
-        "poster": "images/poster-10.png",
+        "poster": "poster-10.png",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sintel (2010), Blender Foundation, CC BY 3.0"
     },
@@ -127,7 +127,7 @@ const movies = [
         "year": 2025,
         "duration": "10 episodes",
         "description": "A sound engineer records her home valley before a dam floods it.",
-        "poster": "images/poster-11.png",
+        "poster": "poster-11.png",
         "trailer": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
         "credit": "Big Buck Bunny (2008), Blender Foundation, CC BY 3.0"
     },
@@ -139,7 +139,7 @@ const movies = [
         "year": 2023,
         "duration": "1h 18m",
         "description": "A cleaning robot accidentally joins a fighting tournament.",
-        "poster": "images/poster-12.png",
+        "poster": "poster-12.png",
         "trailer": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
         "credit": "Sintel (2010), Blender Foundation, CC BY 3.0"
     }
