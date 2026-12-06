@@ -7,7 +7,7 @@ const movies = [
         "year": 2024,
         "duration": "1h 52m",
         "description": "A taxi driver meets a visitor from the future.",
-        "poster": "images/poster-1.png",
+        "poster": "poster-1.png",
         "trailer": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
         "credit": "Big Buck Bunny (2008), Blender Foundation, CC BY 3.0"
     },
