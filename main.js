@@ -107,7 +107,6 @@ function renderCards(boxId, movies, isRow, isWatchlist) {
 }
 
 function renderHome() {
-    // Sample picks, not real viewing statistics or personalised recommendations.
     renderCards("trendingRow", titles.slice(0, 6), true, false);
     renderCards("popularRow", titles.slice(5, 11), true, false);
     let newTitles = [];
